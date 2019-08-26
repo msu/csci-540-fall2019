@@ -45,6 +45,7 @@ After successfully completing this course, students will be able to:
 No required text book but optional are highly recommended
 
 Optional and highly recommended:
+
 * [Database System
   Concepts](https://www.amazon.com/Database-System-Concepts-Abraham-Silberschatz-ebook/dp/B07PPHYQGV)
   by Abraham Silberschatz, Henry F. Korth and S. Sudarshan
