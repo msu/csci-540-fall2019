@@ -79,9 +79,9 @@ in class.
 
 | Date  | Description                                                                       | Assigned                           | Due                                   | Recommended Reading                        |
 |-------|-----------------------------------------------------------------------------------|------------------------------------|---------------------------------------|--------------------------------------------|
-| 08/26 |                                                                                   |                                    |                                       |                                            |
-| 08/28 |                                                                                   |                                    |                                       |                                            |
-| 08/30 | Relational Store                                                                  | Homework 0                         |                                       |                                            |
+| 08/26 | [Intro](./notes/2019-08-26.pdf)                                                   |                                    |                                       |                                            |
+| 08/28 | [Environment setup](./env/README.md)                                              |                                    |                                       |                                            |
+| 08/30 | Relational Store                                                                  | Homework 0                         |                                       | 7DB-Relational Day 1                       |
 |       |                                                                                   |                                    |                                       |                                            |
 
 ### Sept
@@ -89,8 +89,8 @@ in class.
 | Date  | Description                                                                       | Assigned                           | Due                                   | Recommended Reading                        |
 |-------|-----------------------------------------------------------------------------------|------------------------------------|---------------------------------------|--------------------------------------------|
 | 09/02 | NO CLASS (LABOR DAY)                                                              |                                    |                                       |                                            |
-| 09/04 |                                                                                   |                                    |                                       |                                            |
-| 09/06 |                                                                                   | Homework 1                         | Homework 0                            |                                            |
+| 09/04 |                                                                                   |                                    |                                       | 7DB-Relational Day 2                       |
+| 09/06 |                                                                                   | Homework 1                         | Homework 0                            | 7DB-Relational Day 3                       |
 |       |                                                                                   |                                    |                                       |                                            |
 | 09/09 | Column Store                                                                      |                                    |                                       |                                            |
 | 09/11 |                                                                                   |                                    |                                       |                                            |
