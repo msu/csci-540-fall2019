@@ -22,7 +22,7 @@ David L. Millman, Ph.D.
 
 **Email**: david.millman@montana.edu
 
-**Office hours**: Mon 15:30 - 15:50, Thurs 13:00-13:50, or by appointment
+**Office hours**: Mon 15:00 - 15:50, Thurs 13:00-13:50, or by appointment
 
 **Office**: Barnard Hall 359
 
