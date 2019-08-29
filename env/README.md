@@ -19,7 +19,7 @@ of the clients for interacting with the database (but we will see how that
 goes). The client container will change throughout the semester so you may need
 to rebuild it periodically.  To build the client:
 
-    cd clients
+    cd client
     docker build -t adv-db/clients .
 
 # Setting up Postgres
@@ -36,7 +36,7 @@ And to run the container
 Assuming that you have built the client, we can get a psql shell by running the
 following commands
 
-    docker run --net=host -it adv/clients psql -h localhost -U postgres postgres
+    docker run --net=host -it adv-db/clients psql -h localhost -U postgres postgres
 
 To make sure everything worked, in the clients shell run a few "erronius" commands
 that produce an error and you should see error messages in the adv-db/postgres
