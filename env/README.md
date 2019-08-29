@@ -8,6 +8,10 @@ that you can run on your system.
 This document will help you get setup and going.  Install docker for your
 environment [see install docs](https://docs.docker.com/install/).
 
+If you are running a version of Windows that does not meet the minimal requirements
+of docker, then you may have to use docker toolbox. The installation instructions 
+may be found at https://docs.docker.com/toolbox/toolbox_install_windows/.
+
 # Setting up the client
 
 Note, I am planning on building one container called client that contains most
