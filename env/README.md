@@ -13,7 +13,7 @@ requirements of docker, then you may have to use docker toolbox. See the [docker
 windows installation
 directions](https://docs.docker.com/toolbox/toolbox_install_windows/).
 
-# Setting up the client
+## Setting up the client
 
 Note, I am planning on building one container called client that contains most
 of the clients for interacting with the database (but we will see how that
@@ -23,7 +23,7 @@ to rebuild it periodically.  To build the client:
     cd client
     docker build -t adv-db/clients .
 
-# Setting up Postgres
+## Setting up Postgres
 
 Building is similar to other containers:
 
@@ -51,6 +51,27 @@ I see the following error in the container running postgres
 
 You should be good to go!
 
+## Tips
 
+You may want to access files from your local machine in the client container,
+which is the work flow that I was using during my demos in class.  To access
+content from the host machine in a container, we will need to link a directory
+on the host with the container.  We can link the directory with the `-v` option.
+For example, if I wanted to link the directory `/home/dlm/adv-db` on my host
+machine with `/mnt/` in the container I would run
+
+    docker run --net=host -v /home/dlm/adv-db:/mnt/ \
+        -it adv-db/clients bash
+
+This will start a bash shell in the container.  If you navigate over to `/mnt`
+in the container, you will see the contents of `/home/dlm/adv-db`!
+
+**Pro Tip**: You can even use a sub-shell to mount the current
+directory.  So, in class, when I am working on a file locally and then running
+the script though postgres in the container, I was running
+
+    docker run --net=host -v $(pwd):/mnt/ \
+        -it adv-db/clients \
+        psql -h localhost -U postgres -d advdb -f /mnt/day1.sql
 
 
