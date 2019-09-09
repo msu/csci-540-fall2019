@@ -51,6 +51,10 @@ I see the following error in the container running postgres
 
 You should be good to go!
 
+## Setting up hbase
+
+Check out the README.md in the hbase directory
+
 ## Tips
 
 You may want to access files from your local machine in the client container,
