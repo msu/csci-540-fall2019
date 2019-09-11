@@ -1,2 +1,2 @@
 #!/usr/bin/env bash
-echo docker exec -it myhbase hbase shell $1
+docker exec -it myhbase hbase shell $1
