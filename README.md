@@ -162,13 +162,13 @@ in class.
 
 ### Potential Upcoming Topics:
 
-* Relational (PosgreSQL)
-* Column Stores (HBase)
 * Document Stores (MongoDB, CouchDB)
 * Graph Store (Neo4J)
 * Key-Value Store (Redis)
 * Probabilistic data structures
 * Locality sensitive hashing
+* Journalling/Write ahead logging
+* Compression
 
 ## Evaluation
 
