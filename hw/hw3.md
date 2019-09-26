@@ -50,7 +50,6 @@ Our data has the format:
 # Run the queries
 
 
-
 Now, lets start working on some queries.  Note that some of the later questions
 use aggregation.  You can find more on aggregating from the mongo docs (or if you like 7DBs way of explaining, check out Mongo-Day 2's section "Aggregated Queries":
 
@@ -157,3 +156,27 @@ use aggregation.  You can find more on aggregating from the mongo docs (or if yo
 
 
 
+# What to submit
+
+In a file query.js write your queries where the question is a comment and your
+query is in code. For example:
+
+
+    // 1. Write a MongoDB query to display the fields restaurant\_id, name, borough and
+    //   cuisine for all the documents in the collection restaurant.
+    db.resturants.find(
+      { ... } },
+      { ... }
+    )
+
+    //2. Write a MongoDB query to display the fields restaurant\_id, name, borough and
+    //   cuisine, but exclude the field \_id for all the documents in the collection
+    //   restaurant.
+    db.resturants.find(
+      { ... } },
+      { ... }
+    )
+
+    ...
+
+Upload the file to D2L.
