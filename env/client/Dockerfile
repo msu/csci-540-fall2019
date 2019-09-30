@@ -5,3 +5,4 @@ RUN apt-get install -y \
     postgresql-client \
     mongodb-clients
 
+RUN apt-get install -y redis-tools
