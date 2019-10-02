@@ -104,14 +104,14 @@ in class.
 | 09/25 | [Graph](./notes/2019-09-25.md)               | [Quiz 3](./quiz/2019-09-25.md)                                         |                                    |                                       | 7DB-Neo4j Day 2                            |
 | 09/27 | [Graph](./notes/2019-09-27.md)               |                                                                        | [Homework 4](./hw/hw4.md)          | [Homework 3](./hw/hw3.md)             | 7DB-Neo4j Day 2                            |
 |       |                                              |                                                                        |                                    |                                       |                                            |
-| 09/30 | Key Value Store                              |                                                                        |                                    |                                       | 4DB-Redis Day 1                            |
+| 09/30 | [Redis](./notes/2019-09-30.md)               |                                                                        |                                    |                                       | 7DB-Redis Day 1                            |
 
 ### Oct
 
 | Date  | Description                                                                       | Assigned                           | Due                                   | Recommended Reading                        |
 |-------|-----------------------------------------------------------------------------------|------------------------------------|---------------------------------------|--------------------------------------------|
-| 10/02 |                                                                                   |                                    |                                       |                                            |
-| 10/04 |                                                                                   | Homework 5                         | [Homework 4](./hw/hw.md)              |                                            |
+| 10/02 | [Redis](./notes/2019-10-02.md)                                                    |                                    |                                       | 7DB-Redis Day 2                            |
+| 10/04 |                                                                                   | Homework 5                         | [Homework 4](./hw/hw.md)              | 7DB-Redis Day 3                            |
 |       |                                                                                   |                                    |                                       |                                            |
 | 10/07 |                                                                                   |                                    |                                       |                                            |
 | 10/09 |                                                                                   |                                    |                                       |                                            |
@@ -162,9 +162,6 @@ in class.
 
 ### Potential Upcoming Topics:
 
-* Document Stores (MongoDB, CouchDB)
-* Graph Store (Neo4J)
-* Key-Value Store (Redis)
 * Probabilistic data structures
 * Locality sensitive hashing
 * Journalling/Write ahead logging
