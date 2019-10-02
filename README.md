@@ -111,7 +111,7 @@ in class.
 | Date  | Description                                                                       | Assigned                           | Due                                   | Recommended Reading                        |
 |-------|-----------------------------------------------------------------------------------|------------------------------------|---------------------------------------|--------------------------------------------|
 | 10/02 | [Redis](./notes/2019-10-02.md)                                                    |                                    |                                       | 7DB-Redis Day 2                            |
-| 10/04 | [Redis](./hw/hw5.md)                                                              | [Homework 5](./hw/hw4.md)          | [Homework 4](./hw/hw4.md)             | 7DB-Redis Day 3                            |
+| 10/04 | [Redis](./hw/hw5.md)                                                              | [Homework 5](./hw/hw5.md)          | [Homework 4](./hw/hw4.md)             | 7DB-Redis Day 3                            |
 |       |                                                                                   |                                    |                                       |                                            |
 | 10/07 |                                                                                   |                                    |                                       |                                            |
 | 10/09 |                                                                                   |                                    |                                       |                                            |
