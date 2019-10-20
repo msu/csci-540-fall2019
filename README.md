@@ -117,13 +117,13 @@ in class.
 | 10/09 | Set Membership                               |                                                                        |                                    |                                       | PDS-Ch 2                                   |
 | 10/11 | Set Membership                               |                                                                        |                                    | [Homework 5](./hw/hw5.md)             | PDS-Ch 2                                   |
 |       |                                              |                                                                        |                                    |                                       |                                            |
-| 10/14 |                                              |                                                                        |                                    |                                       |                                            |
-| 10/16 |                                              |                                                                        |                                    |                                       |                                            |
-| 10/18 |                                              |                                                                        | Homework 6                         |                                       |                                            |
+| 10/14 | Cardinality                                  |                                                                        |                                    |                                       | PDS-Ch 3                                   |
+| 10/16 | NO CLASS (DAVE SICK)                         |                                                                        |                                    |                                       |                                            |
+| 10/18 | NO CLASS (DAVE SICK)                         |                                                                        |                                    |                                       |                                            |
 |       |                                              |                                                                        |                                    |                                       |                                            |
-| 10/21 |                                              |                                                                        |                                    |                                       |                                            |
+| 10/21 | Cardinality                                  |                                                                        | [Presentation](./hw/present.md)    |                                       | PDS-Ch 3                                   |
 | 10/23 |                                              |                                                                        |                                    |                                       |                                            |
-| 10/25 |                                              |                                                                        |                                    | Homework 6                            |                                            |
+| 10/25 | NO CLASS (VIDEO LECTURE)                     |                                                                        | Homework 6                         | [Presentation](./hw/present.md)       |                                            |
 |       |                                              |                                                                        |                                    |                                       |                                            |
 | 10/28 |                                              |                                                                        |                                    |                                       |                                            |
 | 10/30 |                                              |                                                                        |                                    |                                       |                                            |
@@ -132,33 +132,33 @@ in class.
 
 | Date  | Description                                                                       | Assigned                           | Due                                   | Recommended Reading                        |
 |-------|-----------------------------------------------------------------------------------|------------------------------------|---------------------------------------|--------------------------------------------|
-| 11/01 |                                                                                   | Homework 7                         |                                       |                                            |
+| 11/01 |                                                                                   | Homework 7                         | Homework 6                            |                                            |
 |       |                                                                                   |                                    |                                       |                                            |
-| 11/04 |                                                                                   |                                    |                                       |                                            |
+| 11/04 |                                                                                   | [Proj Proposal](./hw/proj.md)      |                                       |                                            |
 | 11/06 |                                                                                   |                                    |                                       |                                            |
 | 11/08 |                                                                                   |                                    | Homework 7                            |                                            |
 |       |                                                                                   |                                    |                                       |                                            |
 | 11/11 | NO CLASS (VETERANS DAY)                                                           |                                    |                                       |                                            |
 | 11/13 |                                                                                   |                                    |                                       |                                            |
-| 11/15 | Exam                                                                              |                                    |                                       |                                            |
+| 11/15 | Exam                                                                              |                                    | [Proj Proposal](./hw/proj.md)         |                                            |
 |       |                                                                                   |                                    |                                       |                                            |
-| 11/18 |                                                                                   |                                    |                                       |                                            |
+| 11/18 |                                                                                   | [Proj Discussion](./hw/proj.md)    |                                       |                                            |
 | 11/20 |                                                                                   |                                    |                                       |                                            |
-| 11/21 |                                                                                   |                                    |                                       |                                            |
+| 11/21 |                                                                                   |                                    | [Proj Discussion](./hw/proj.md)       |                                            |
 |       |                                                                                   |                                    |                                       |                                            |
-| 11/25 |                                                                                   |                                    |                                       |                                            |
+| 11/25 |                                                                                   | [Proj](./hw/proj.md)               |                                       |                                            |
 | 11/27 | NO CLASS (THANKSGIVING BREAK)                                                     |                                    |                                       |                                            |
 | 11/29 | NO CLASS (THANKSGIVING BREAK)                                                     |                                    |                                       |                                            |
 
 ### Dec
 
-| Date  | Description                                                                       | Assigned                           | Due                                   | Recommended Reading                        |
-|-------|-----------------------------------------------------------------------------------|------------------------------------|---------------------------------------|--------------------------------------------|
-| 12/02 |                                                                                   |                                    |                                       |                                            |
-| 12/04 |                                                                                   |                                    |                                       |                                            |
-| 12/06 |                                                                                   |                                    |                                       |                                            |
-|       |                                                                                   |                                    |                                       |                                            |
-| 12/09 | (Finals week) 08:00-09:50                                                         |                                    |                                       |                                            |
+| Date  | Description                                                                       | Assigned                           | Due                                          | Recommended Reading                        |
+|-------|-----------------------------------------------------------------------------------|------------------------------------|----------------------------------------------|--------------------------------------------|
+| 12/02 |                                                                                   |                                    |                                              |                                            |
+| 12/04 |                                                                                   |                                    |                                              |                                            |
+| 12/06 |                                                                                   |                                    |                                              |                                            |
+|       |                                                                                   |                                    |                                              |                                            |
+| 12/09 | (Finals week) 08:00-09:50                                                         |                                    | [Proj Writeup & Presentation](./hw/proj.md)  |                                            |
 
 ### Potential Upcoming Topics:
 
@@ -174,8 +174,8 @@ Your grade for this class will be determined by:
 * 10% Quizzes (lowest quiz is dropped)
 * 35% Homework (lowest homework is dropped)
 * 25% Exam
-* 10% Group Presentation
-* 20% Group Project
+* 10% [Group Presentation](./hw/present.md)
+* 20% [Group Project](./hw/proj.md)
 
 ## Policies
 
