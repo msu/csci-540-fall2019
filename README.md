@@ -56,6 +56,11 @@ Optional and highly recommended:
 * [Probabilistic Data Structures and Algorithms for Big Data
   Applications](https://www.amazon.com/Probabilistic-Data-Structures-Algorithms-Applications/dp/3748190484)
   by Andrii Gakhov (PDS in reading below)
+* [Lecture Notes from Modern Algorithmic
+  Toolbox](http://timroughgarden.org/notes.html) by Tim Roughgarden and Greg
+  Valiant (MAT below)
+* [Mining of Massive Datasets](http://i.stanford.edu/~ullman/mmds/book0n.pdf) by
+  Jure Leskovec, Anand Rajaraman, and Jeffrey D. Ullman (MMD below)
 
 Others will be added as relevant.
 
@@ -108,47 +113,47 @@ in class.
 
 ### Oct
 
-| Date  | Description                                  | Quiz                                                                   | Assigned                           | Due                                   | Recommended Reading                        |
-|-------|----------------------------------------------|------------------------------------------------------------------------|------------------------------------|---------------------------------------|--------------------------------------------|
-| 10/02 | [Redis](./notes/2019-10-02.md)               |                                                                        |                                    |                                       | 7DB-Redis Day 2                            |
-| 10/04 | [Redis](./hw/hw5.md)                         |                                                                        | [Homework 5](./hw/hw5.md)          | [Homework 4](./hw/hw4.md)             | 7DB-Redis Day 3                            |
-|       |                                              |                                                                        |                                    |                                       |                                            |
-| 10/07 | Hashing                                      | [Quiz 4](./quiz/2019/09/07.md)                                         |                                    |                                       | PDS-Ch 1                                   |
-| 10/09 | Set Membership                               |                                                                        |                                    |                                       | PDS-Ch 2                                   |
-| 10/11 | Set Membership                               |                                                                        |                                    | [Homework 5](./hw/hw5.md)             | PDS-Ch 2                                   |
-|       |                                              |                                                                        |                                    |                                       |                                            |
-| 10/14 | Cardinality                                  |                                                                        |                                    |                                       | PDS-Ch 3                                   |
-| 10/16 | NO CLASS (DAVE SICK)                         |                                                                        |                                    |                                       |                                            |
-| 10/18 | NO CLASS (DAVE SICK)                         |                                                                        |                                    |                                       |                                            |
-|       |                                              |                                                                        |                                    |                                       |                                            |
-| 10/21 | Cardinality                                  |                                                                        | [Presentation](./hw/present.md)    |                                       | PDS-Ch 3                                   |
-| 10/23 |                                              |                                                                        |                                    |                                       |                                            |
-| 10/25 | NO CLASS (VIDEO LECTURE)                     |                                                                        | Homework 6                         | [Presentation](./hw/present.md)       |                                            |
-|       |                                              |                                                                        |                                    |                                       |                                            |
-| 10/28 |                                              |                                                                        |                                    |                                       |                                            |
-| 10/30 |                                              |                                                                        |                                    |                                       |                                            |
+| Date  | Description                                           | Quiz                                                                   | Assigned                           | Due                                   | Recommended Reading                        |
+|-------|-------------------------------------------------------|------------------------------------------------------------------------|------------------------------------|---------------------------------------|--------------------------------------------|
+| 10/02 | [Redis](./notes/2019-10-02.md)                        |                                                                        |                                    |                                       | 7DB-Redis Day 2                            |
+| 10/04 | [Redis](./hw/hw5.md)                                  |                                                                        | [Homework 5](./hw/hw5.md)          | [Homework 4](./hw/hw4.md)             | 7DB-Redis Day 3                            |
+|       |                                                       |                                                                        |                                    |                                       |                                            |
+| 10/07 | Hashing                                               | [Quiz 4](./quiz/2019-10-07.md)                                         |                                    |                                       | PDS-Ch 1                                   |
+| 10/09 | Set Membership                                        |                                                                        |                                    |                                       | PDS-Ch 2                                   |
+| 10/11 | Set Membership                                        |                                                                        |                                    | [Homework 5](./hw/hw5.md)             | PDS-Ch 2                                   |
+|       |                                                       |                                                                        |                                    |                                       |                                            |
+| 10/14 | Cardinality                                           |                                                                        |                                    |                                       | PDS-Ch 3                                   |
+| 10/16 | NO CLASS (DAVE SICK)                                  |                                                                        |                                    |                                       |                                            |
+| 10/18 | NO CLASS (DAVE SICK)                                  |                                                                        |                                    |                                       |                                            |
+|       |                                                       |                                                                        |                                    |                                       |                                            |
+| 10/21 | Cardinality                                           |                                                                        | [Presentation](./hw/present.md)    |                                       | PDS-Ch 3                                   |
+| 10/23 | Cardinality                                           | [Quiz 5](./quiz/2019-10-23.md)                                         |                                    |                                       | PDS-Ch 3                                   |
+| 10/25 | NO CLASS ([Video on Frequency](http://bit.ly/2pSG5cP))| [Quiz 6](./quiz/2019-10-25.md)                                         | Homework 6                         | [Presentation](./hw/present.md)       | PDS-Ch 4                                   |
+|       |                                                       |                                                                        |                                    |                                       |                                            |
+| 10/28 | Frequency                                             |                                                                        |                                    |                                       | PDS-Ch 4                                   |
+| 10/30 | MapReduce                                             |                                                                        |                                    |                                       | MMD-Ch 2                                   |
 
 ### Nov
 
-| Date  | Description                                                                       | Assigned                           | Due                                   | Recommended Reading                        |
-|-------|-----------------------------------------------------------------------------------|------------------------------------|---------------------------------------|--------------------------------------------|
-| 11/01 |                                                                                   | Homework 7                         | Homework 6                            |                                            |
-|       |                                                                                   |                                    |                                       |                                            |
-| 11/04 |                                                                                   | [Proj Proposal](./hw/proj.md)      |                                       |                                            |
-| 11/06 |                                                                                   |                                    |                                       |                                            |
-| 11/08 |                                                                                   |                                    | Homework 7                            |                                            |
-|       |                                                                                   |                                    |                                       |                                            |
-| 11/11 | NO CLASS (VETERANS DAY)                                                           |                                    |                                       |                                            |
-| 11/13 |                                                                                   |                                    |                                       |                                            |
-| 11/15 | Exam                                                                              |                                    | [Proj Proposal](./hw/proj.md)         |                                            |
-|       |                                                                                   |                                    |                                       |                                            |
-| 11/18 |                                                                                   | [Proj Discussion](./hw/proj.md)    |                                       |                                            |
-| 11/20 |                                                                                   |                                    |                                       |                                            |
-| 11/21 |                                                                                   |                                    | [Proj Discussion](./hw/proj.md)       |                                            |
-|       |                                                                                   |                                    |                                       |                                            |
-| 11/25 |                                                                                   | [Proj](./hw/proj.md)               |                                       |                                            |
-| 11/27 | NO CLASS (THANKSGIVING BREAK)                                                     |                                    |                                       |                                            |
-| 11/29 | NO CLASS (THANKSGIVING BREAK)                                                     |                                    |                                       |                                            |
+| Date  | Description                                                                       | Assigned                           | Due                                   | Recommended Reading                              |
+|-------|-----------------------------------------------------------------------------------|------------------------------------|---------------------------------------|--------------------------------------------------|
+| 11/01 | MapReduce                                                                         | Homework 7                         | Homework 6                            | MMD-Ch 2                                         |
+|       |                                                                                   |                                    |                                       |                                                  |
+| 11/04 | Similarity                                                                        | [Proj Proposal](./hw/proj.md)      |                                       | MMD-Ch 3 / PDS-Ch 6                              |
+| 11/06 | Similarity                                                                        |                                    |                                       | MMD-Ch 3 / PDS-Ch 6                              |
+| 11/08 | Similarity                                                                        |                                    | Homework 7                            | MMD-Ch 3 / PDS-Ch 6                               |
+|       |                                                                                   |                                    |                                       |                                                  |
+| 11/11 | NO CLASS (VETERANS DAY)                                                           |                                    |                                       |                                                  |
+| 11/13 | Dim Reduction                                                                     |                                    |                                       | [MAT-L4](http://timroughgarden.org/s17/l/l4.pdf) |
+| 11/15 | Exam                                                                              |                                    | [Proj Proposal](./hw/proj.md)         |                                                  |
+|       |                                                                                   |                                    |                                       |                                                  |
+| 11/18 |                                                                                   | [Proj Discussion](./hw/proj.md)    |                                       |                                                  |
+| 11/20 |                                                                                   |                                    |                                       |                                                  |
+| 11/21 |                                                                                   |                                    | [Proj Discussion](./hw/proj.md)       |                                                  |
+|       |                                                                                   |                                    |                                       |                                                  |
+| 11/25 |                                                                                   | [Proj](./hw/proj.md)               |                                       |                                                  |
+| 11/27 | NO CLASS (THANKSGIVING BREAK)                                                     |                                    |                                       |                                                  |
+| 11/29 | NO CLASS (THANKSGIVING BREAK)                                                     |                                    |                                       |                                                  |
 
 ### Dec
 
@@ -162,8 +167,6 @@ in class.
 
 ### Potential Upcoming Topics:
 
-* Probabilistic data structures
-* Locality sensitive hashing
 * Journalling/Write ahead logging
 * Compression
 
