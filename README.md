@@ -128,7 +128,7 @@ in class.
 |       |                                                                                   |                                 |                                    |                                  |                       |
 | 10/21 | [Cardinality](./notes/2019-10-21.pdf)                                             |                                 | [Presentation](./hw/present.md)    |                                  | PDS-Ch 3              |
 | 10/23 | [Cardinality](./notes/2019-10-23.pdf)                                             | [Quiz 5](./quiz/2019-10-23.md)  |                                    |                                  | PDS-Ch 3              |
-| 10/25 | NO CLASS - [Frequency](./notes/2019-10-25.pdf) - [Video](http://bit.ly/2pSG5cP)   | [Quiz 6](./quiz/2019-10-25.md)  | Homework 6                         | [Presentation](./hw/present.md)  | PDS-Ch 4              |
+| 10/25 | NO CLASS - [Frequency](./notes/2019-10-25.pdf) - [Video](http://bit.ly/2pSG5cP)   | [Quiz 6](./quiz/2019-10-25.md)  | [Homework 6](./hw/hw6.md           | [Presentation](./hw/present.md)  | PDS-Ch 4              |
 |       |                                                                                   |                                 |                                    |                                  |                       |
 | 10/28 | Frequency                                                                         |                                 |                                    |                                  | PDS-Ch 4              |
 | 10/30 | MapReduce                                                                         |                                 |                                    |                                  | MMD-Ch 2              |
@@ -137,7 +137,7 @@ in class.
 
 | Date  | Description                                                                       | Assigned                           | Due                                   | Recommended Reading                              |
 |-------|-----------------------------------------------------------------------------------|------------------------------------|---------------------------------------|--------------------------------------------------|
-| 11/01 | MapReduce                                                                         | Homework 7                         | Homework 6                            | MMD-Ch 2                                         |
+| 11/01 | MapReduce                                                                         | Homework 7                         | [Homework 6](./hw/hw6.md)             | MMD-Ch 2                                         |
 |       |                                                                                   |                                    |                                       |                                                  |
 | 11/04 | Similarity                                                                        | [Proj Proposal](./hw/proj.md)      |                                       | MMD-Ch 3 / PDS-Ch 6                              |
 | 11/06 | Similarity                                                                        |                                    |                                       | MMD-Ch 3 / PDS-Ch 6                              |
