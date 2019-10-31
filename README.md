@@ -135,25 +135,25 @@ in class.
 
 ### Nov
 
-| Date  | Description                                                                       | Assigned                           | Due                                   | Recommended Reading                              |
-|-------|-----------------------------------------------------------------------------------|------------------------------------|---------------------------------------|--------------------------------------------------|
-| 11/01 | MapReduce                                                                         | Homework 7                         | [Homework 6](./hw/hw6.md)             | MMD-Ch 2                                         |
-|       |                                                                                   |                                    |                                       |                                                  |
-| 11/04 | Similarity                                                                        | [Proj Proposal](./hw/proj.md)      |                                       | MMD-Ch 3 / PDS-Ch 6                              |
-| 11/06 | Similarity                                                                        |                                    |                                       | MMD-Ch 3 / PDS-Ch 6                              |
-| 11/08 | Similarity                                                                        |                                    | Homework 7                            | MMD-Ch 3 / PDS-Ch 6                              |
-|       |                                                                                   |                                    |                                       |                                                  |
-| 11/11 | NO CLASS (VETERANS DAY)                                                           |                                    |                                       |                                                  |
-| 11/13 | Dim Reduction                                                                     |                                    |                                       | [MAT-L4](http://timroughgarden.org/s17/l/l4.pdf) |
-| 11/15 | Exam                                                                              |                                    | [Proj Proposal](./hw/proj.md)         |                                                  |
-|       |                                                                                   |                                    |                                       |                                                  |
-| 11/18 |                                                                                   | [Proj Discussion](./hw/proj.md)    |                                       |                                                  |
-| 11/20 |                                                                                   |                                    |                                       |                                                  |
-| 11/21 |                                                                                   |                                    | [Proj Discussion](./hw/proj.md)       |                                                  |
-|       |                                                                                   |                                    |                                       |                                                  |
-| 11/25 |                                                                                   | [Proj](./hw/proj.md)               |                                       |                                                  |
-| 11/27 | NO CLASS (THANKSGIVING BREAK)                                                     |                                    |                                       |                                                  |
-| 11/29 | NO CLASS (THANKSGIVING BREAK)                                                     |                                    |                                       |                                                  |
+| Date  | Description                                | Quiz                                 | Assigned                           | Due                                   | Recommended Reading                              |
+|-------|--------------------------------------------|--------------------------------------|------------------------------------|---------------------------------------|--------------------------------------------------|
+| 11/01 | MapReduce                                  | [Quiz 7](./quiz/2019-11-01.md)       | Homework 7                         | [Homework 6](./hw/hw6.md)             | MMD-Ch 2                                         |
+|       |                                            |                                      |                                    |                                       |                                                  |
+| 11/04 | Similarity                                 |                                      | [Proj Proposal](./hw/proj.md)      |                                       | MMD-Ch 3 / PDS-Ch 6                              |
+| 11/06 | Similarity                                 |                                      |                                    |                                       | MMD-Ch 3 / PDS-Ch 6                              |
+| 11/08 | Similarity                                 |                                      |                                    | Homework 7                            | MMD-Ch 3 / PDS-Ch 6                              |
+|       |                                            |                                      |                                    |                                       |                                                  |
+| 11/11 | NO CLASS (VETERANS DAY)                    |                                      |                                    |                                       |                                                  |
+| 11/13 | Dim Reduction                              |                                      |                                    |                                       | [MAT-L4](http://timroughgarden.org/s17/l/l4.pdf) |
+| 11/15 | Exam                                       |                                      |                                    | [Proj Proposal](./hw/proj.md)         |                                                  |
+|       |                                            |                                      |                                    |                                       |                                                  |
+| 11/18 |                                            |                                      | [Proj Discussion](./hw/proj.md)    |                                       |                                                  |
+| 11/20 |                                            |                                      |                                    |                                       |                                                  |
+| 11/21 |                                            |                                      |                                    | [Proj Discussion](./hw/proj.md)       |                                                  |
+|       |                                            |                                      |                                    |                                       |                                                  |
+| 11/25 |                                            |                                      | [Proj](./hw/proj.md)               |                                       |                                                  |
+| 11/27 | NO CLASS (THANKSGIVING BREAK)              |                                      |                                    |                                       |                                                  |
+| 11/29 | NO CLASS (THANKSGIVING BREAK)              |                                      |                                    |                                       |                                                  |
 
 ### Dec
 
