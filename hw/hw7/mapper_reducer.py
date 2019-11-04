@@ -28,3 +28,4 @@ class MapperReducer(object):
                 cur_key, cur_val = k, [v]
             else:
                 cur_val.append(v)
+        reducefunc(self._emit, cur_key, cur_val)
