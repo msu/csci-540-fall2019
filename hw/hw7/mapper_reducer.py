@@ -1,11 +1,12 @@
 import os
 import sys
 import re
+import json
 
 class MapperReducer(object):
 
     def _emit(self, k, v):
-        print(k, ":", v)
+        print(k, ":", json.dumps(v))
 
     def map(self, mapfunc, path, omit=["gen.py"]):
         for fname in os.listdir(path):
@@ -20,6 +21,7 @@ class MapperReducer(object):
         cur_key, cur_val = None, []
         for line in f:
             k, v = line.strip().split(" : ")
+            v = json.loads(v)
             if k != cur_key:
                 if cur_key is not None:
                     reducefunc(self._emit, cur_key, cur_val)
