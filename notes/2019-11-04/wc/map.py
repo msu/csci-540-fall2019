@@ -16,4 +16,6 @@ def mapfunc(emit, handle):
                 emit(w, 1)
 
 mr = mapper_reducer.MapperReducer()
-mr.map(mapfunc, '.')
+mr.map(mapfunc, '.',
+    omit=['.map.py.swp', '.reduce.py.swp']
+)
