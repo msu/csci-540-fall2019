@@ -68,8 +68,8 @@ You will have two steps:
 |-------|-------------------------------------------|-----------------------------------|
 | 11/15 | Realtime DBs                              | Prashanta Saha and Saidur Rahman  |
 | 11/18 | DB Security                               | David Kelly and Kemal Turksonmez  |
-| 11/20 | Rainbow Tables                            | Andrew Johnson and John Singleton |
-| 11/22 | Blockchain DBs                            | Grant Nelson                      |
+| 11/20 | Rainbow Tables                            | Andrew Johnson                    |
+| 11/22 | Blockchain DBs                            | Grant Nelson and Singleton        |
 | 11/25 | Multi-objective query planning            | Mark Harris and Peng Zou          |
 | 12/02 | Community Detection                       | Britney Gibbs and Michael Hewitt  |
 | 12/04 | Streaming Clustering                      | Parker Folkman and Caleb Whitman  |
