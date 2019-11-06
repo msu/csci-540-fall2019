@@ -145,13 +145,13 @@ in class.
 |       |                                            |                                      |                                    |                                       |                                                  |
 | 11/11 | NO CLASS (VETERANS DAY)                    |                                      |                                    |                                       |                                                  |
 | 11/13 | Dim Reduction                              |                                      |                                    |                                       | [MAT-L4](http://timroughgarden.org/s17/l/l4.pdf) |
-| 11/15 | Exam                                       |                                      |                                    | [Proj Proposal](./hw/proj.md)         |                                                  |
+| 11/15 | Realtime DBs (Saha, Rahman)                |                                      | Exam                               | [Proj Proposal](./hw/proj.md)         |                                                  |
 |       |                                            |                                      |                                    |                                       |                                                  |
-| 11/18 |                                            |                                      | [Proj Discussion](./hw/proj.md)    |                                       |                                                  |
-| 11/20 |                                            |                                      |                                    |                                       |                                                  |
-| 11/21 |                                            |                                      |                                    | [Proj Discussion](./hw/proj.md)       |                                                  |
+| 11/18 | DB Security (Kelly, Turksonmez)            |                                      | [Proj Discussion](./hw/proj.md)    |                                       |                                                  |
+| 11/20 | Rainbow Tables (Johnson, Singleton)        |                                      |                                    |                                       |                                                  |
+| 11/22 | Blockchain DBs (Nelson)                    |                                      |                                    | [Proj Discussion](./hw/proj.md)       |                                                  |
 |       |                                            |                                      |                                    |                                       |                                                  |
-| 11/25 |                                            |                                      | [Proj](./hw/proj.md)               |                                       |                                                  |
+| 11/25 | Multi-Obj Query Planning (Harris, Zou)     |                                      | [Proj](./hw/proj.md)               |                                       |                                                  |
 | 11/27 | NO CLASS (THANKSGIVING BREAK)              |                                      |                                    |                                       |                                                  |
 | 11/29 | NO CLASS (THANKSGIVING BREAK)              |                                      |                                    |                                       |                                                  |
 
@@ -159,9 +159,9 @@ in class.
 
 | Date  | Description                                                                       | Assigned                           | Due                                          | Recommended Reading                        |
 |-------|-----------------------------------------------------------------------------------|------------------------------------|----------------------------------------------|--------------------------------------------|
-| 12/02 |                                                                                   |                                    |                                              |                                            |
-| 12/04 |                                                                                   |                                    |                                              |                                            |
-| 12/06 |                                                                                   |                                    |                                              |                                            |
+| 12/02 | Community Detection (Gibbs, Hewitt)                                               |                                    |                                              |                                            |
+| 12/04 | Streaming Clustering (Folkman, Whitman)                                           |                                    |                                              |                                            |
+| 12/06 | CouchDB versioning & Conflict Resolution (Hoy, Watson)                            |                                    |                                              |                                            |
 |       |                                                                                   |                                    |                                              |                                            |
 | 12/09 | (Finals week) 08:00-09:50                                                         |                                    | [Proj Writeup & Presentation](./hw/proj.md)  |                                            |
 
