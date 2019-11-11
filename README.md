@@ -61,6 +61,9 @@ Optional and highly recommended:
   Valiant (MAT below)
 * [Mining of Massive Datasets](http://i.stanford.edu/~ullman/mmds/book0n.pdf) by
   Jure Leskovec, Anand Rajaraman, and Jeffrey D. Ullman (MMD below)
+* SE-Radio:
+    - [Advanced Postgres](https://www.se-radio.net/2019/04/se-radio-episode-362-simon-riggs-on-advanced-features-of-postgresql/)
+    - [Query Planning](https://www.se-radio.net/2018/06/se-radio-episode-328-bruce-momjian-on-the-postgres-query-planner/)
 
 Others will be added as relevant.
 
