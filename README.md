@@ -137,11 +137,11 @@ in class.
 
 | Date  | Description                                | Quiz                                 | Assigned                           | Due                                   | Recommended Reading                              |
 |-------|--------------------------------------------|--------------------------------------|------------------------------------|---------------------------------------|--------------------------------------------------|
-| 11/01 | [MapReduce](./2019-11-01.pdf)              | [Quiz 7](./quiz/2019-11-01.md)       | [Homework 7](./hw/hw7/)            | [Homework 6](./hw/hw6.md)             | MMD-Ch 2                                         |
+| 11/01 | [MapReduce](./notes/2019-11-01.pdf)        | [Quiz 7](./quiz/2019-11-01.md)       | [Homework 7](./hw/hw7/)            | [Homework 6](./hw/hw6.md)             | MMD-Ch 2                                         |
 |       |                                            |                                      |                                    |                                       |                                                  |
-| 11/04 | [MapReduce](./2019-11-04)                  | [Quiz 8](./quiz/2019-11-04.md)       | [Proj Proposal](./hw/proj.md)      |                                       | MMD-Ch 2                                         |
-| 11/06 | [Similarity](./2019-11-06.pdf)             |                                      |                                    |                                       | MMD-Ch 3 / PDS-Ch 6                              |
-| 11/08 | [Similarity](./2019-11-08.pdf)             |                                      |                                    | [Homework 7](./hw/hw7/)               | MMD-Ch 3 / PDS-Ch 6                              |
+| 11/04 | [MapReduce](./notes/2019-11-04)            | [Quiz 8](./quiz/2019-11-04.md)       | [Proj Proposal](./hw/proj.md)      |                                       | MMD-Ch 2                                         |
+| 11/06 | [Similarity](./notes/2019-11-06.pdf)       |                                      |                                    |                                       | MMD-Ch 3 / PDS-Ch 6                              |
+| 11/08 | [Similarity](./notes/2019-11-08.pdf)       |                                      |                                    | [Homework 7](./hw/hw7/)               | MMD-Ch 3 / PDS-Ch 6                              |
 |       |                                            |                                      |                                    |                                       |                                                  |
 | 11/11 | NO CLASS (VETERANS DAY)                    |                                      |                                    |                                       |                                                  |
 | 11/13 | Dim Reduction                              |                                      |                                    |                                       | [MAT-L4](http://timroughgarden.org/s17/l/l4.pdf) |
