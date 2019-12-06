@@ -162,9 +162,10 @@ in class.
 
 | Date  | Description                                                                       | Assigned                           | Due                                          | Recommended Reading                                                           |
 |-------|-----------------------------------------------------------------------------------|------------------------------------|----------------------------------------------|-------------------------------------------------------------------------------|
-| 12/02 | Community Detection (Gibbs, Hewitt)                                               |                                    |                                              | [Graph Algos Ch 6](https://neo4j.com/graph-algorithms-book/)                  |
-| 12/04 | Streaming Clustering (Folkman, Whitman)                                           |                                    |                                              |                                                                               |
-| 12/06 | CouchDB versioning & Conflict Resolution (Hoy, Watson)                            |                                    |                                              |                                                                               |
+| 12/02 | [Community Detection (Gibbs, Hewitt)](./notes/2019-12-02.pdf)                     |                                    |                                              | [Graph Algos Ch 6](https://neo4j.com/graph-algorithms-book/)                  |
+| 12/04 | Streaming Clustering (Folkman, Whitman)                                           |                                    |                                              | [clustering](https://www.youtube.com/watch?v=4b5d3muPQmA) MMD--7.6            |
+| 12/06 | CouchDB versioning & Conflict Resolution (Hoy, Watson)                            |                                    |                                              | [about couch](https://www.youtube.com/watch?v=aOE90VAVOcU)                    |
+|
 |       |                                                                                   |                                    |                                              |                                                                               |
 | 12/09 | (Finals week) 08:00-09:50                                                         |                                    | [Proj Writeup & Presentation](./hw/proj.md)  |                                                                               |
 
